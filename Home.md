@@ -17,6 +17,7 @@
 
 - Michele Maggiore, "Gravitational Waves".
 - Sean M. Carroll, "Spacetime and Geometry" , based on [these lecture notes](https://arxiv.org/abs/gr-qc/9712019).
+- Kipp Thorne [lecture notes](https://faculty.washington.edu/seattle/physics544/2011-lectures/thorne-GW.pdf) for 2011 U. Washington course.
 
 ## Resources
 
