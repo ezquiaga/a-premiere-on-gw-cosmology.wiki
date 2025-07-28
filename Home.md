@@ -2,15 +2,23 @@
 
 ## Course description
 
+This course aims at introducing how to probe the Universe history and fundamental components with gravitational waves. 
+The focus is on signals from compact binary coalescences such as black holes and neutron stars. The field is young and rapidly evolving (which is exciting!), so the materials should be consider as an initial invitation to further exploration.
+
+The content of the course is based on a set of [lectures notes](https://github.com/ezquiaga/a-premiere-on-gw-cosmology/blob/main/Lecture_Notes_BHs_GWs.pdf) that have been prepared for a longer program. 
+Therefore, below I specify the most relevant sections for each lecture. 
+
+The course is complemented with a set of exercises and additional resources. 
+
 ## Lecture by lecture
 
-| Lecture # | Topic | Notes | Exercises |
-|---:|---|---|---|
-| 1 | Gravitational waves across the cosmos | | |
-| 2 | Compact binary coalescences | | |
-| 3 | Standard sirens | | |
-| 4 | Gravitational wave lensing | | |
-| 5 | Current results and future prospects | | |
+| Lecture # | Topic | Notes | Most relevant sections | Exercises |
+|---:|---|---|---| ---|
+| 1 | Gravitational waves across the cosmos | | 6.1 | |
+| 2 | Compact binary coalescences | | | |
+| 3 | Standard sirens | | | |
+| 4 | Gravitational wave lensing | | | |
+| 5 | Current results and future prospects | | | |
 
 
 ## Further references
