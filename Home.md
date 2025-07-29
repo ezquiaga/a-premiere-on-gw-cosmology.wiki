@@ -14,7 +14,7 @@ The course is complemented with a set of exercises and additional resources.
 
 | Lecture # | Topic | Notes | Most relevant sections | Exercises |
 |---:|---|---|---| ---|
-| 1 | Gravitational waves across the cosmos | | 6.1 | |
+| 1 | Gravitational waves across the cosmos | GW propagation in curved backgrounds + short-wave expansion | 6.1 | 1 |
 | 2 | Compact binary coalescences | | | |
 | 3 | Standard sirens | | | |
 | 4 | Gravitational wave lensing | | | |
