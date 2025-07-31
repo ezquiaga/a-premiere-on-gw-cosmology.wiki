@@ -29,4 +29,5 @@ The course is complemented with a set of exercises and additional resources.
 
 ## Resources
 
+- Explore inspiral-merger-ringdown waveforms. Play with Rico Lo [google colab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb)
 - [Spectral Sirens](https://github.com/ezquiaga/spectral_sirens)
