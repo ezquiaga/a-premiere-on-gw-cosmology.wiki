@@ -16,9 +16,9 @@ The course is complemented with a set of exercises and additional resources.
 |---:|---|---|---| ---|
 | 1 | Gravitational waves across the cosmos | GW propagation in curved backgrounds + short-wave expansion | 6.1 | 1 |
 | 2 | Compact binary coalescences | Derivation quadrupole formula + inspiral waveform compact binary meger  | 5.1, 5.2 | 2 |
-| 3 | GW propagation in cosmological backgrounds | GW redshirting and damping | 6.2 | 3 |
-| 4 | Gravitational wave lensing | | | |
-| 5 | Current results and future prospects | | | |
+| 3 | GW propagation in cosmological backgrounds | GW redshirting and damping + sky localization | 6.2, 7.1 | 3 |
+| 4 | Standard sirens + Gravitational wave lensing | Bright, dark and spectral sirens + derivation diffraction integral and stationary phase approximation| 6.4, 6.3 | 4 |
+| 5 | Data analysis, current results and future prospects | matched-filtering, SNR, parameter estimation, Fisher matrix | 7.2 | 5 |
 
 
 ## Further references
